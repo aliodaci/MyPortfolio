@@ -1,0 +1,13 @@
+﻿@model List<Skill>
+<div class="col-six tab-full right">
+    <h3>Alanlarım</h3>
+    @foreach (var item in Model)
+    {
+        <ul class="skill-bars">
+            <li>
+                <div class="progress percent"><span>%@item.Value</span></div>
+                <strong>@item.Title</strong>
+            </li>
+        </ul>
+    }
+</div>
